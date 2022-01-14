@@ -1,17 +1,21 @@
-## Linux host
+## Display host
 
-Primary machine, handles state for experiences.
+Primary host. Handles display, layout, and state for experiences. Runs Ubuntu Server 20.04. 
 
-* [footron-controller](https://github.com/BYU-PCCL/footron-controller/)
 * [footron-controller-dotfiles](https://github.com/BYU-PCCL/footron-controller-dotfiles/)
-* [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
+* [footron-controller](https://github.com/BYU-PCCL/footron-controller/)
 * [footron-wm](https://github.com/BYU-PCCL/footron-wm/)
 * [footron-placard](https://github.com/BYU-PCCL/footron-placard/)
+* [footron-web-shell](https://github.com/BYU-PCCL/footron-web-shell/)
+* [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
 * [footron-loader](https://github.com/BYU-PCCL/footron-loader/)
+* [footron-4pong](https://github.com/BYU-PCCL/footron-4pong/)
+* [footron-messaging-python](https://github.com/BYU-PCCL/footron-messaging-python/)
+* [footron-messaging-js](https://github.com/BYU-PCCL/footron-messaging-js/)
 
-## Windows host
+## Windows machine
 
-Displays windows-only experiences, including those using Unreal Engine.
+Displays windows-only experiences, including those using Unreal Engine. Runs Windows 10 Enterprise.
 
 * [footron-windows](https://github.com/BYU-PCCL/footron-windows/)
 
