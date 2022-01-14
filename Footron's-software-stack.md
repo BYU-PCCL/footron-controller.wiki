@@ -32,7 +32,7 @@ Hosts the web frontend, public API, and routes protocol messages to the [display
 * [footron-messaging-python](https://github.com/BYU-PCCL/footron-messaging-python/)
 * [footron-messaging-js](https://github.com/BYU-PCCL/footron-messaging-js/)
 
-## Experience developer tools and templates
+## Experience development tools and templates
 
 * [footron-controls-cli](https://github.com/BYU-PCCL/footron-controls-cli/)
 * [footron-app-template-python](https://github.com/BYU-PCCL/footron-app-template-python/)
