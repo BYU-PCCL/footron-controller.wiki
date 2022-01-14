@@ -7,6 +7,7 @@ Primary machine, handles state for experiences.
 * [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
 * [footron-wm](https://github.com/BYU-PCCL/footron-wm/)
 * [footron-placard](https://github.com/BYU-PCCL/footron-placard/)
+* [footron-loader](https://github.com/BYU-PCCL/footron-loader/)
 
 ## Windows host
 
