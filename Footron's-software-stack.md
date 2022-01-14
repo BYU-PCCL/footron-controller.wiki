@@ -21,4 +21,8 @@ Displays windows-only experiences, including those using Unreal Engine. Runs Win
 
 ## API server
 
+Hosts the web frontend, public API, and routes protocol messages to the display host. Also handles QR code authentication lifecycle.
+
+* [footron-router](https://github.com/BYU-PCCL/footron-router)
+
 ... to be continued ...
