@@ -1,4 +1,6 @@
-## Linux host (Primary machine, handles internal state for experiences)
+## Linux host
+
+Primary machine, handles state for experiences.
 
 * [footron-controller](https://github.com/BYU-PCCL/footron-controller/)
 * [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
@@ -6,7 +8,9 @@
 * [footron-placard](https://github.com/BYU-PCCL/footron-placard/)
 * [footron-controller-dotfiles](https://github.com/BYU-PCCL/footron-controller-dotfiles/)
 
-## Windows host (Displays windows-only experiences including)
+## Windows host
+
+Displays windows-only experiences, including those using Unreal Engine.
 
 * [footron-windows](https://github.com/BYU-PCCL/footron-windows/)
 
