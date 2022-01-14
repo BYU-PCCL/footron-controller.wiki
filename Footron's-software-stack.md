@@ -10,8 +10,6 @@ Primary host. Handles display, layout, and state for experiences. Runs Ubuntu Se
 * [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
 * [footron-loader](https://github.com/BYU-PCCL/footron-loader/)
 * [footron-4pong](https://github.com/BYU-PCCL/footron-4pong/)
-* [footron-messaging-python](https://github.com/BYU-PCCL/footron-messaging-python/)
-* [footron-messaging-js](https://github.com/BYU-PCCL/footron-messaging-js/)
 
 ## Windows machine
 
@@ -23,6 +21,20 @@ Displays windows-only experiences, including those using Unreal Engine. Runs Win
 
 Hosts the web frontend, public API, and routes protocol messages to the [display host](#display-host). Also handles QR code authentication lifecycle. Runs Ubuntu Server 20.04.
 
-* [footron-router](https://github.com/BYU-PCCL/footron-router)
+* [footron-api-dotfiles](https://github.com/BYU-PCCL/footron-api-dotfiles/)
+* [footron-api](https://github.com/BYU-PCCL/footron-api/)
+* [footron-router](https://github.com/BYU-PCCL/footron-router/)
 
-... to be continued ...
+## Messaging protocol client libraries
+
+* [footron-protocol-python](https://github.com/BYU-PCCL/footron-protocol-python/)
+* [footron-controls-client](https://github.com/BYU-PCCL/footron-controls-client/)
+* [footron-messaging-python](https://github.com/BYU-PCCL/footron-messaging-python/)
+* [footron-messaging-js](https://github.com/BYU-PCCL/footron-messaging-js/)
+
+## Experience developer tools and templates
+
+* [footron-controls-cli](https://github.com/BYU-PCCL/footron-controls-cli/)
+* [footron-app-template-python](https://github.com/BYU-PCCL/footron-app-template-python/)
+* [footron-app-template-js](https://github.com/BYU-PCCL/footron-app-template-js)
+* [footron-controls-template-typescript](https://github.com/BYU-PCCL/footron-controls-template-typescript/)
