@@ -15,6 +15,7 @@ Primary host. Handles display, layout, and state for experiences. Runs Ubuntu Se
 
 Displays windows-only experiences, including those using Unreal Engine. Runs Windows 10 Enterprise.
 
+* [footron-windows-dotfiles](https://github.com/BYU-PCCL/footron-windows-dotfiles)
 * [footron-windows](https://github.com/BYU-PCCL/footron-windows/)
 
 ## API server
