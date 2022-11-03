@@ -1,3 +1,5 @@
+<img width="600" src="https://user-images.githubusercontent.com/24789592/199823371-6b138e22-bb34-4b26-a313-725f329e9b45.png"/>
+
 ## Display host
 
 Primary host. Handles display, layout, and state for experiences. Runs Ubuntu Server 20.04. 
