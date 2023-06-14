@@ -9,7 +9,7 @@ Primary host. Handles display, layout, and state for experiences. Runs Ubuntu Se
 * [footron-wm](https://github.com/BYU-PCCL/footron-wm/)
 * [footron-placard](https://github.com/BYU-PCCL/footron-placard/)
 * [footron-web-shell](https://github.com/BYU-PCCL/footron-web-shell/)
-* [footron-experiences](https://github.com/BYU-PCCL/footron-experiences/)
+* [footron-data](https://github.com/BYU-PCCL/footron-data/)
 * [footron-loader](https://github.com/BYU-PCCL/footron-loader/)
 * [footron-4pong](https://github.com/BYU-PCCL/footron-4pong/)
 
